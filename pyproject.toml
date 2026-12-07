@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultralytics-yolov11"
+version = "0.1.0"
+description = "YOLOv11 with WindowGraphModeling"
+requires-python = ">=3.8"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "pandas",
+    "pyyaml",
+    "requests",
+    "pillow",
+    "opencv-python",
+    "scipy",
+    "matplotlib",
+    "seaborn",
+    "pytz",
+]
+
+[tool.setuptools]
+packages = ["ultralytics"]

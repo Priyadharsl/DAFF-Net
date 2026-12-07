@@ -1,0 +1,15 @@
+# DroneVehicle Dataset
+
+path: C:\winndows-yolo-versions\winndows-yolo-versions\datasets\DroneVehiclesDatasetYOLO   # Change this to your dataset root
+
+train: train/images
+val: val/images
+test: test/images
+
+# Number of classes
+nc: 2
+
+# Class names
+names:
+  0: small-vehicle
+  1: large-vehicle
